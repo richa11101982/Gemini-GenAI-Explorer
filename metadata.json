@@ -1,0 +1,5 @@
+{
+  "name": "Gemini GenAI Explorer",
+  "description": "A world-class interactive explorer for the Google GenAI SDK. Features real-time chat, multimodal vision analysis, and Google Search grounding capabilities wrapped in a modern, responsive UI.",
+  "requestFramePermissions": []
+}
